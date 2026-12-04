@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.rsi.exp2.signature.v1",
+ "algorithm": "ed25519",
+ "merkle_root": "a99eb74b09d4087aa351f80c07e5ab843e7a0cbe4734602395771a837b636de0",
+ "signature_b64": "oQ/6NFFoTY3Fhr7lTYyxpbIQW/LNTohpBcjxBnalYUK3mdmOY5u4ZQfS3oBkm8SeDeT5OleLy5O132uANp6sAg=="
+}

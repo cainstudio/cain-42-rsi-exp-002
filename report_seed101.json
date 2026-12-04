@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.rsi.exp2.report.v1",
+ "seed": 101,
+ "seconds": 18.69,
+ "rows": 10000,
+ "rates": {
+  "0": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 1.0,
+   "TOP12": 1.0,
+   "TOP24": 1.0,
+   "COLD_2X": 1.0
+  },
+  "1": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.582,
+   "TOP12": 0.582,
+   "TOP24": 0.582,
+   "COLD_2X": 0.612
+  },
+  "2": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.468,
+   "TOP12": 0.562,
+   "TOP24": 0.536,
+   "COLD_2X": 0.562
+  },
+  "3": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.476,
+   "TOP12": 0.54,
+   "TOP24": 0.492,
+   "COLD_2X": 0.636
+  }
+ },
+ "paired": {
+  "TOP12_vs_FROZEN": {
+   "b": 0,
+   "c": 658,
+   "p": 1.0
+  },
+  "TOP12_vs_GROW_ALL": {
+   "b": 79,
+   "c": 0,
+   "p": 1.6543612251060553e-24
+  },
+  "TOP12_vs_TOP24": {
+   "b": 37,
+   "c": 0,
+   "p": 7.275957614183426e-12
+  },
+  "TOP12_vs_COLD_2X": {
+   "b": 189,
+   "c": 252,
+   "p": 0.9988650093856277
+  }
+ },
+ "hypotheses": {
+  "H1_growth_hurts": true,
+  "H2_top12_recovers": false,
+  "H3_top24_between": true,
+  "H4_curation_beats_double": false
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.rsi.exp2.combined.v1",
+ "experiment": "EXP-2-CURATION",
+ "rows": 20000,
+ "seeds": [
+  101,
+  202
+ ],
+ "generations": 4,
+ "tasks_per_generation": 500,
+ "arms": [
+  "FROZEN",
+  "GROW_ALL",
+  "TOP12",
+  "TOP24",
+  "COLD_2X"
+ ],
+ "pooled_rates": {
+  "0": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 1.0,
+   "TOP12": 1.0,
+   "TOP24": 1.0,
+   "COLD_2X": 1.0
+  },
+  "1": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.619,
+   "TOP12": 0.619,
+   "TOP24": 0.619,
+   "COLD_2X": 0.68
+  },
+  "2": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.532,
+   "TOP12": 0.589,
+   "TOP24": 0.567,
+   "COLD_2X": 0.662
+  },
+  "3": {
+   "FROZEN": 1.0,
+   "GROW_ALL": 0.531,
+   "TOP12": 0.556,
+   "TOP24": 0.538,
+   "COLD_2X": 0.7
+  }
+ },
+ "paired": {
+  "TOP12_vs_FROZEN": {
+   "b": 0,
+   "c": 1236,
+   "p": 1.0
+  },
+  "TOP12_vs_GROW_ALL": {
+   "b": 106,
+   "c": 24,
+   "p": 8.577171074651869e-14
+  },
+  "TOP12_vs_TOP24": {
+   "b": 60,
+   "c": 20,
+   "p": 4.290279933524806e-06
+  },
+  "TOP12_vs_COLD_2X": {
+   "b": 360,
+   "c": 638,
+   "p": 1.0
+  }
+ },
+ "hypotheses": {
+  "H1_growth_hurts": true,
+  "H2_top12_recovers": false,
+  "H3_top24_between": true,
+  "H4_curation_beats_double": false
+ },
+ "verdict": "H1 and H3 SUPPORTED; H2 and H4 NOT_SUPPORTED",
+ "finding": "Uncurated growth hurts (replicated). Usage-count curation does NOT recover the frozen library and does NOT beat a cold search with double compute. The initial verified chunk library is special; naive usage curation is not a substitute.",
+ "limits": [
+  "constructed domain",
+  "fixed curation heuristic (usage count), not a learned policy",
+  "study-signed, not OMEGA-sealed",
+  "0 external review"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.rsi.exp2.manifest.v1",
+ "experiment": "EXP-2-CURATION",
+ "files": {
+  "preregistration.json": "0cbf23bdb2cbcd9ed8b5bb8a9b8066830ef18fd5c5836fa4734c76cc1cb20414",
+  "report_combined.json": "e5b2e74aad92a5a4e1304325821940a8fd0239ea536bfe9dfa4cfee64380dc91",
+  "report_seed101.json": "ead02a4ba3fc525e51686e123bf7e6382f17ed20011105e4d974c7b35bf844ff",
+  "report_seed202.json": "90ede9fa3a1cd83a113b904393470e0da7b28ed9253fb7caccfd39d8361d609a",
+  "rows_seed101.jsonl": "79c16c605e0059331a2004900dad9646516aa4bc3fef5d5234d1b6cab5fcf2e9",
+  "rows_seed202.jsonl": "144dce928be1569dfd13de4fbb778ece5efd93f87bd4edf884e6fbc024f01fcb",
+  "run.py": "7ecbfa625476bcbd901c942acd657f3fe3d41f71e6e48e2722dfa947d797ae46"
+ }
+}
